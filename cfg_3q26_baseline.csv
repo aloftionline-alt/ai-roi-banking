@@ -1,0 +1,14 @@
+item,value,unit,source_url,note
+total_revenue_q,2322,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+noninterest_expense_q,1393,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+salaries_and_benefits_q,750,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+equipment_and_software_q,202,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+outside_services_q,174,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+net_income_available_to_common_q,599,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 quarterly
+avg_common_equity,23644,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 average
+avg_tangible_common_equity,15759,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 average
+effective_tax_rate,0.209,ratio,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 (includes discrete benefits)
+efficiency_ratio,0.600,ratio,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26
+roe_reported,0.1005,ratio,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 return on average common equity
+rotce_reported,0.1508,ratio,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,3Q26 return on average tangible common equity
+total_assets,234464,USD_m,https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/3q26-earnings-press-release.pdf,Sept 30 2026

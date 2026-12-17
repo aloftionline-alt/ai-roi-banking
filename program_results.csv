@@ -1,0 +1,11 @@
+approach,program,expected_npv,prob_loss
+Bolt-on tools,sdlc_agents,0.461,0.424
+Bolt-on tools,mainframe_modernization,-6.164,0.743
+Bolt-on tools,controls_automation,10.312,0.223
+Bolt-on tools,callcenter_resolution_agents,2.102,0.2
+Bolt-on tools,call_intent_classification,1.464,0.178
+Workflow redesign,sdlc_agents,26.066,0.157
+Workflow redesign,mainframe_modernization,18.75,0.192
+Workflow redesign,controls_automation,75.069,0.148
+Workflow redesign,callcenter_resolution_agents,13.324,0.148
+Workflow redesign,call_intent_classification,8.196,0.146

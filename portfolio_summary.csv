@@ -1,0 +1,3 @@
+,expected_npv_usd_m,p10_npv,p90_npv,prob_loss,median_payback_months,pct_with_payback_in_horizon,yr3_rotce_uplift_bps,yr3_roe_uplift_bps,yr3_pct_of_noninterest_expense
+Bolt-on tools,8.18,-23.34,35.72,0.33,43.0,0.83,11.7,7.8,0.42
+Workflow redesign,141.4,46.63,223.33,0.03,26.0,0.99,37.55,25.03,1.34

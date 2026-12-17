@@ -1,0 +1,6 @@
+program,build_usd_m,annual_gross_benefit_usd_m,reported_3yr_roi_x
+sdlc_agents,20.0,30.0,2.0
+mainframe_modernization,30.0,25.0,0.67
+controls_automation,32.0,50.0,2.12
+callcenter_resolution_agents,5.0,9.5,2.8
+call_intent_classification,2.6,5.59,3.3

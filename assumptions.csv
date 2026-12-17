@@ -1,0 +1,18 @@
+name,value,type,rationale
+p_success,0.85,assumption,No public data on use-case failure rates; tested in sensitivity analysis
+realized_vs_reported_alpha,8,assumption,Reported case returns are expectations from client interviews (selection bias); Beta(8-2) = mean 80% realization
+realized_vs_reported_beta,2,assumption,See above
+benefit_lognormal_sigma,0.25,assumption,General estimation uncertainty
+build_overrun_mu,0.05,assumption,Typical IT overrun drift
+build_overrun_sigma,0.20,assumption,Typical IT overrun volatility
+run_share_low,0.05,assumption,Lower bound of run cost as share of benefits delivered
+run_share_mode,0.10,assumption,Modal run cost share
+run_share_high,0.20,sourced,McKinsey: token/compute/ops can reach as much as 20% of labor costs
+bolt_on_rel_capture_low,0.25,derived,10% / 40% (copilot gain vs redesigned gain at same global bank)
+bolt_on_rel_capture_mode,0.3125,derived,12.5% / 40%
+bolt_on_rel_capture_high,0.375,derived,15% / 40%
+bolt_on_build_multiplier,0.70,assumption,Bolt-on skips process redesign and change management; robustness-checked at 0.5 and 1.0
+discount_rate,0.10,assumption,Approximate bank cost of equity; sensitivity 8-12%
+horizon_months,60,assumption,Five-year view (McKinsey benchmark ROI is 3-year)
+n_sims,5000,setting,Monte Carlo draws
+seed,7,setting,Reproducibility
